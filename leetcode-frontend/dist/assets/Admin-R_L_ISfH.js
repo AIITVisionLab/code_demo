@@ -1,0 +1,1 @@
+import{q as t,a as o,c as n,b as s}from"./index-CqwtBPYr.js";const a={},c={class:"p-6"};function r(d,e){return o(),n("div",c,[...e[0]||(e[0]=[s("h1",{class:"text-2xl font-bold mb-4"},"Admin Dashboard",-1),s("p",null,"管理后台页面开发中...",-1)])])}const _=t(a,[["render",r]]);export{_ as default};
